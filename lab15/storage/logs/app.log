@@ -1,0 +1,21 @@
+[31-Jan-2026 15:19:32 Europe/Berlin] PHP Warning:  require(C:\xampp\htdocs\lab15\config/../app/models/ProductModel.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\lab15\config\bootstrap.php on line 23
+[31-Jan-2026 15:19:32 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\lab15\config/../app/models/ProductModel.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\lab15\config\bootstrap.php:23
+Stack trace:
+#0 C:\xampp\htdocs\lab15\public\index.php(3): require()
+#1 {main}
+  thrown in C:\xampp\htdocs\lab15\config\bootstrap.php on line 23
+[31-Jan-2026 15:19:55 Europe/Berlin] PHP Warning:  require(C:\xampp\htdocs\lab15\config/../app/models/ProductModel.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\lab15\config\bootstrap.php on line 23
+[31-Jan-2026 15:19:55 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\lab15\config/../app/models/ProductModel.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\lab15\config\bootstrap.php:23
+Stack trace:
+#0 C:\xampp\htdocs\lab15\public\index.php(3): require()
+#1 {main}
+  thrown in C:\xampp\htdocs\lab15\config\bootstrap.php on line 23
+[31-Jan-2026 15:23:48 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1049] Unknown database 'lab15' in C:\xampp\htdocs\lab15\config\bootstrap.php:32
+Stack trace:
+#0 C:\xampp\htdocs\lab15\config\bootstrap.php(32): PDO->__construct('mysql:host=loca...', 'root', '', Array)
+#1 C:\xampp\htdocs\lab15\public\index.php(3): require('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\lab15\config\bootstrap.php on line 32
+[2026-01-31 15:36:07] CREATE: name=he price=1 image=null
+[2026-01-31 15:36:11] DELETE: id=13
+[2026-01-31 15:36:30] EDIT: id=12 name=Bánh nho price=100000
